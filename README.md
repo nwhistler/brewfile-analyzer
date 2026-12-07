@@ -1,5 +1,7 @@
 # Brewfile Analyzer
 
+> **This project is retired and no longer maintained.** It is archived and read-only. No further updates, fixes or support will be provided.
+
 Beautiful, editable documentation for your Homebrew setup — powered by a fast DuckDB backend and a simple local web UI.
 
 [Download latest (.zip)](https://github.com/nwhistler/brewfile-analyzer/archive/refs/heads/main.zip) • [Raw installer script](https://raw.githubusercontent.com/nwhistler/brewfile-analyzer/main/install.sh)
